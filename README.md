@@ -9,9 +9,18 @@
 - **Bug bounty content:** an introduction to responsible security research
 - **Beginner education:** ethical hacking concepts, taught for legal and defensive use
 
+## The platform (preview)
+
+- **Arena:** six Red vs Blue missions covering SQL injection, secure code, password clues, log analysis and phishing
+- **Community feed and network:** a preview with sample members; posts stay in your own browser for now
+- **Security news:** short summaries with practical steps and source links
+- **Daju:** our mascot and guide
+
+Every target in the Arena is simulated in the browser. To run it, open `index.html`. No installation is needed.
+
 ## In progress
 
-- **CyberZBin website:** security resources in one place, with Daju, our mascot and guide
+- **Accounts and shared posts:** so members can really connect with each other
 - **CyberZBin Android app:** a security news feed and defensive tools
 - **Hack Like a Hero:** a beginner-friendly book on ethical hacking tools
 
